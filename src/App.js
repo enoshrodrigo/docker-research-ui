@@ -35,7 +35,7 @@ import { jsPDF } from "jspdf";
 import { FormControl, InputLabel, Select, MenuItem } from '@mui/material';
 import html2canvas from "html2canvas";
 
-const BASE_URL = 'https://docker-research-ehdcarbecpfff5ff.canadacentral-01.azurewebsites.net/';
+const BASE_URL = 'https://research-docker-argkffcvdsekc2ep.canadacentral-01.azurewebsites.net';
 
 const API = {
   fetchForecastData: async (city) => {
